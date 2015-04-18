@@ -1,6 +1,6 @@
 # Indice
 
-## [InstalacionCodigoFuente](InstalacionCodigoFuente)
+## [Instalación](InstalacionCodigoFuente)
 
 ### [GNU/Linux](InstalacionCodigoFuente#gnulinux)
 
