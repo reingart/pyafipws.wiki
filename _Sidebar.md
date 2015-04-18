@@ -1,11 +1,11 @@
 # Indice
 
-## GNU/Linux
+## [GNU/Linux](#gnulinux)
 
 * [Debian y derivados (Ubuntu)](#debian-y-derivados-ubuntu)
 * [Fedora, CentOS, Red-Hat](#fedora-centos-red-hat)
 
-## Windows
+## [Windows](#windows)
 
 * [Instalación automatizada](#instalaci%C3%B3n-automatizada)
 * [Dependencias](#dependencias)
@@ -14,7 +14,7 @@
 
 ## [Uso en Producción](#usoenproduccion)
 
-## Entornos Virtuales (virtualenv)
+## [Entornos Virtuales](#entornos-virtuales-virtualenv)
 
 * [venv en GNU/Linux](#venv-en-gnulinux)
 * [venv en Windows](#venv-en-windows)
