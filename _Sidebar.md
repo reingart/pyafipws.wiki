@@ -1,4 +1,4 @@
-# Indice
+# [Indice](Home)
 
 ## [Instalación](InstalacionCodigoFuente)
 
@@ -14,7 +14,7 @@
 * [Registración](InstalacionCodigoFuente#registracion)
 * [Generación de Instalador](InstalacionCodigoFuente#generaci%C3%B3n-de-instalador)
 
-### [Uso en Producción](InstalacionCodigoFuente#usoenproduccion)
+### [Uso en Producción](InstalacionCodigoFuente#uso-en-producci%C3%B3n)
 
 ### [Entornos Virtuales](InstalacionCodigoFuente#entornos-virtuales-virtualenv)
 
