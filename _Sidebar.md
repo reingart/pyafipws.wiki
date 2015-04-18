@@ -9,12 +9,12 @@
 
 ### [Windows](InstalacionCodigoFuente#windows)
 
-* [Instalación automatizada](InstalacionCodigoFuente#instalaci%C3%B3n-automatizada)
+* [Instalación automatizada](InstalacionCodigoFuente#instalación-automatizada)
 * [Dependencias](InstalacionCodigoFuente#dependencias)
 * [Registración](InstalacionCodigoFuente#registracion)
-* [Generación de Instalador](InstalacionCodigoFuente#generaci%C3%B3n-de-instalador)
+* [Generación de Instalador](InstalacionCodigoFuente#generación-de-instalador)
 
-### [Uso en Producción](InstalacionCodigoFuente#uso-en-producci%C3%B3n)
+### [Uso en Producción](InstalacionCodigoFuente#uso-en-producción)
 
 ### [Entornos Virtuales](InstalacionCodigoFuente#entornos-virtuales-virtualenv)
 
