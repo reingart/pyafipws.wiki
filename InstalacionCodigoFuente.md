@@ -6,29 +6,23 @@ Antes de proceder, recomendamos revisar y consultar los siguientes sitios:
   * [Incidencias](http://code.google.com/p/pyafipws/issues/list?can=1&q=&colspec=ID+Type+Status+Priority+Milestone+Owner+Summary&cells=tiles): tickets con consultas o inconvenientes para su resolución.
   * **VIDEO Explicativo Paso a Paso:** ([blip.tv](http://blip.tv/file/4957362) o [youtube](http://www.youtube.com/watch?v=y12qv93c4s8)) sobre instalación en Windows: Python, dependencias y prueba en producción.
 
-**Indice:**
-
-
-
 # Instalación desde el código fuente #
 
 Para usar la interfaz y herramientas relacionadas no es necesario compilar ni empaquetar o generar instaladores, simplemente se puede utilizar el código fuente (respetando la licencia [GPLv3](http://code.google.com/p/pyafipws/source/browse/licencia.txt) de software libre), como se describe a continuación:
 
 Descargar el código fuente:
   * Desde [pyafipws-master.zip](https://github.com/reingart/pyafipws/archive/master.zip) (última versión para desarrollo empaquetada de [GitHub](https://github.com/reingart/pyafipws)) **recomendado**
-  * ~~Desde [downloads](Descargas.md) (versiones estables), por ejemplo [pyafipws-r108.zip](http://code.google.com/p/pyafipws/downloads/detail?name=pyafipws-r108.zip&can=2&q=) y descomprimir en una carpeta, por ej. pyafipws  GoogleCode no permite nuevas descargas, ver espejo en [GitHub](https://github.com/reingart/pyafipws/releases) para liberaciones recientes
-  * Desde el [Repositorio Principal](http://code.google.com/p/pyafipws/source/checkout) (versión de desarrollo, requiere [Mercurial](http://mercurial.selenic.com/)):
+  * Desde [releases](https://github.com/reingart/pyafipws/releases) (versiones estables y preliminares),  y descomprimir en una carpeta, por ej. pyafipws
+  * Desde el [Repositorio Principal](https://github.com/reingart/pyafipws/) versión de desarrollo, requiere Git, [Mercurial](http://mercurial.selenic.com/) y [HgGit](http://hg-git.github.io/):
 ```
-hg clone https://pyafipws.googlecode.com/hg/ pyafipws 
-```~~
+hg clone git+ssh://git@github.com/reingart/pyafipws.git pyafipws
+```
 
-Para WSFEv1 y WSMTXCA es necesaria adicionalmente la librería [PySimpleSoap](http://code.google.com/p/pysimplesoap), especificamente la rama [pysimplesoap-reingart.zip](https://pysimplesoap.googlecode.com/archive/reingart.zip) (archivo comprimido)
+Para WSFEv1 y WSMTXCA es necesaria adicionalmente la librería [PySimpleSoap](https://github.com/pysimplesoap/pysimplesoap), especificamente la rama [pysimplesoap-reingart.zip](https://pysimplesoap.googlecode.com/archive/reingart.zip) (archivo comprimido)
 
-Para PyRece es necesaria adicionalmente la librería [PyFPDF](http://code.google.com/p/pyfpdf), recomendamos la última versión de desarrollo [pyfpdf.zip](https://pyfpdf.googlecode.com/archive/default.zip) (archivo comprimido)
+Para PyRece es necesaria adicionalmente la librería [PyFPDF](https://github.com/reingart/pyfpdf), recomendamos la última versión de desarrollo [pyfpdf.zip](https://github.com/reingart/pyfpdf/archive/master.zip) (archivo comprimido)
 
 Para PyI25 (códigos de barra) es requerida la biblioteca [Python Imaging Library](http://www.pythonware.com/products/pil/) (PIL), y también podría usarse [Pillow](https://pypi.python.org/pypi/Pillow/) ("fork" disponible en PyPI)
-
-Nota: Se recomienda bajar las versiones de repositorio de [PyAfipWs](http://code.google.com/p/pyafipws/source/checkout) y [PySimpleSoap](http://code.google.com/p/pysimplesoap/source/checkout) ya que tienen las últimas mejoras.
 
 ## GNU/Linux ##
 
