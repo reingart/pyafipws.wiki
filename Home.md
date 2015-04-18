@@ -1,10 +1,9 @@
 <table width='100%' border='0'>
-<tr><td width='30%'><a href='http://www.python.org/'><img src='http://www.python.org/static/community_logos/python-logo.png' alt='Python' border='0' align='left' /></a>
-</td><td width='30%'><a href='http://www.pyafipws.com.ar/'><img src='http://www.pyafipws.com.ar/_/rsrc/1262297678232/config/app/images/customLogo/customLogo.gif?revision=1' align='center' border='0' alt='PyAfipWs' /></a>
-</td><td width='30%'><a href='http://www.gnu.org/licenses/gpl.html'><img src='http://www.gnu.org/graphics/gplv3-127x51.png' alt='GPLv3' border='0' align='left' /></a>
+<tr><td width='33%'><a href='http://www.python.org/'><img src='http://www.python.org/static/community_logos/python-logo.png' alt='Python' border='0' align='left' /></a>
+</td><td width='33%'><a href='http://www.pyafipws.com.ar/'><img src='http://www.pyafipws.com.ar/_/rsrc/1262297678232/config/app/images/customLogo/customLogo.gif?revision=1' align='center' border='0' alt='PyAfipWs' /></a>
+</td><td width='33%'><a href='http://www.gnu.org/licenses/gpl.html'><img src='http://www.gnu.org/graphics/gplv3-127x51.png' alt='GPLv3' border='0' align='left' /></a>
 </td>
-<td><a href='https://github.com/reingart/pyafipws'><img src='https://s3.amazonaws.com/github/ribbons/forkme_right_red_aa0000.png' alt='Fork me on GitHub' border='0' /></a>
-</td></tr>
+</tr>
 </table>
 
 **PyAfipWs** contienen módulos para acceder a los servicios webs de factura electronica de la AFIP (RG1956/05, RG1361/02, RG1345/02, RG2265/07, RG2289/07, RG2177/06, RG2485/08, RG2904/10, RG2926/10, RG3067/11, RG3536/13, RG3571/13, RG3668/14), liquidación y trazabilidad de granos, consulta de operaciones cambiaras, depositario fiel. También incluye soporte para código de operaciones de translado -remito electrónico- (ARBA), servicios web de trazabilidad de medicamentos (ANMAT), precursores químicos (SEDRONAR/RENPRE) y productos fitosanitarios/veterinarios (SENASA).
