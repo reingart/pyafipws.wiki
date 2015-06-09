@@ -15,7 +15,7 @@ Descargar el código fuente:
   * Desde [releases](https://github.com/reingart/pyafipws/releases) (versiones estables y preliminares),  y descomprimir en una carpeta, por ej. pyafipws
   * Desde el [Repositorio Principal](https://github.com/reingart/pyafipws/) versión de desarrollo, requiere Git, [Mercurial](http://mercurial.selenic.com/) y [HgGit](http://hg-git.github.io/):
 ```
-hg clone git+ssh://git@github.com/reingart/pyafipws.git pyafipws
+git clone git+ssh://git@github.com/reingart/pyafipws.git pyafipws
 ```
 
 Para WSFEv1 y WSMTXCA es necesaria adicionalmente la librería [PySimpleSoap](https://github.com/pysimplesoap/pysimplesoap), especificamente la rama [pysimplesoap-reingart.zip](https://pysimplesoap.googlecode.com/archive/reingart.zip) (archivo comprimido)
