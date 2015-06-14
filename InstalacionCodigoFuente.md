@@ -36,7 +36,7 @@ apt-get install python-httplib2 python-m2crypto
 Descargar e instalar PySimpleSoap:
 
 ```
-hg clone https://code.google.com/p/pysimplesoap/ 
+hg clone https://code.google.com/p/pysimplesoap/ -b reingart
 cd pysimplesoap
 hg update reingart
 sudo python setup.py install
