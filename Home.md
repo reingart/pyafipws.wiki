@@ -45,7 +45,7 @@ Ver http://www.pyafipws.com.ar para más información.
 
 ### Publicaciones y Presentaciones: ###
 
-  * [Artículo](http://www.41jaiio.org.ar/sites/default/files/15_JSL_2012.pdf) (41JAIIO - JSL 2012 - ISSN: 1850-2857) y [Charla](http://www.41jaiio.org.ar/sites/default/files/ProgramaJSL.pdf) en las JAIIO 2012 (Jornadas Argentinas de Informática Organizadas por SADIO y celebrado en la Universidad de La Plata)
+  * [Artículo](http://41jaiio.sadio.org.ar/sites/default/files/15_JSL_2012.pdf) (41JAIIO - JSL 2012 - ISSN: 1850-2857) y [Charla](http://41jaiio.sadio.org.ar/sites/default/files/ProgramaJSL.pdf) en las JAIIO 2012 (Jornadas Argentinas de Informática Organizadas por SADIO y celebrado en la Universidad de La Plata)
   * [Artículo](http://revista.python.org.ar/2/es/html/pyafip.html) Revista Python Entre Todos. Abril 2011. ISSN 1853-2071
   * Charla en la [CISL 2011](http://www.cisl.org.ar/). [Presentación](http://t.co/albZqNY) - [Video](http://t.co/tsRTnNg) (Conferencia Internacional de Software Libre, celebrada en la Biblioteca Nacional)
   * [Charla en Conferencia Python Argentina 2010](http://ar.pycon.org/2010/activity/accepted#451) (Córdoba, Universidad Siglo 21)
