@@ -4,7 +4,7 @@ Antes de proceder, recomendamos revisar y consultar los siguientes sitios:
   * [Python Argentina](http://www.python.org.ar/pyar/ListaDeCorreo): soporte técnico sobre python comunitario gratuito (por lista de correo, chat, etc.)
   * [Sitio Web del Proyecto](http://www.pyafipws.com.ar/): información técnica y anuncios
   * [Incidencias](http://code.google.com/p/pyafipws/issues/list?can=1&q=&colspec=ID+Type+Status+Priority+Milestone+Owner+Summary&cells=tiles): tickets con consultas o inconvenientes para su resolución.
-  * **VIDEO Explicativo Paso a Paso:** ([blip.tv](http://blip.tv/file/4957362) o [youtube](http://www.youtube.com/watch?v=y12qv93c4s8)) sobre instalación en Windows: Python, dependencias y prueba en producción.
+  * **VIDEO Explicativo Paso a Paso:** [Windows 10](https://www.youtube.com/watch?v=QLy2XhL0f5M) [WinXP](http://www.youtube.com/watch?v=y12qv93c4s8)) sobre instalación en Windows: Python, dependencias y prueba en producción.
 
 # Instalación desde el código fuente #
 
