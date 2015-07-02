@@ -4,7 +4,7 @@ Antes de proceder, recomendamos revisar y consultar los siguientes sitios:
   * [Python Argentina](http://www.python.org.ar/pyar/ListaDeCorreo): soporte técnico sobre python comunitario gratuito (por lista de correo, chat, etc.)
   * [Sitio Web del Proyecto](http://www.pyafipws.com.ar/): información técnica y anuncios
   * [Incidencias](http://code.google.com/p/pyafipws/issues/list?can=1&q=&colspec=ID+Type+Status+Priority+Milestone+Owner+Summary&cells=tiles): tickets con consultas o inconvenientes para su resolución.
-  * **VIDEO Explicativo Paso a Paso:** [Windows 10](https://www.youtube.com/watch?v=QLy2XhL0f5M) **¡nuevo!** o [WinXP](http://www.youtube.com/watch?v=y12qv93c4s8) sobre instalación en Windows: Python, dependencias y prueba en producción.
+  * **VIDEO Explicativo Paso a Paso:** [Windows 10](https://www.youtube.com/watch?v=QLy2XhL0f5M) **¡nuevo!** (funciona también para Windows 8.1, 7 y otros), o [WinXP](http://www.youtube.com/watch?v=y12qv93c4s8) sobre instalación en Windows: Python, dependencias y prueba en producción.
 
 # Instalación desde el código fuente #
 
@@ -97,22 +97,6 @@ python2.6 setup.py install
 
 ## Windows ##
 
-### Instalación automatizada ###
-
-Para facilitar la instalación se proveen dos scripts que automatizan el proceso:
-
-  * [venv.bat](https://code.google.com/p/pyafipws/source/browse/venv.bat): crea un entorno virtual (opcional, ver [abajo](InstalacionCodigoFuente#Entornos_Virtuales_(virtualenv).md))
-  * [setup.bat](https://code.google.com/p/pyafipws/source/browse/setup.bat): descarga e instala las dependencias, registrando todos los componentes
-
-Pasos **instalación rápida**:
-  1. Descargar [pyafipws-master.zip](https://github.com/reingart/pyafipws/archive/master.zip),  descomprimirlo e ingresar a la carpeta pyafipws-master
-  1. Ejecutar `setup.bat` (doble click o por una consola `cmd`)
-
-Se recomienda ejecutarlos como Administrador, y es necesario instalar [Python 2.7.9](https://www.python.org/downloads/windows/) previamente.
-Los usuarios avanzados pueden ejecutar previamente `venv.bat` por consola, para crear un entorno virtual.
-
-Para mayor información ver siguientes secciones con los detalles.
-
 ### Dependencias ###
 
 Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar los instaladores de los siguientes requisitos (seleccionar la columna según versión del sistema operativo y arquitectura de CPU):
@@ -134,31 +118,6 @@ Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar 
   * Ciertos paquetes son versiones históricas (marcados con dos asteriscos `**`), alojados para compatibilidad hacia atrás.
   * Se recomienda **Python 2.7.9** para nuevas instalaciones, ya que incorpora las últimas características y cubre los recientes temas de seguridad.
   * Las versiones "amd64" también funcionan para arquitecturas Intel x86 64 bits (se utiliza la denominación original).
-
-#### Desarrollo ####
-
-Para obtener el código fuente de las dependencias principales (en especial para los contribuidores que deseen realizar ajustes), recomendamos clonar una versión actualizada desde el repositorio.
-
-**Nota:** este paso no es necesario si el paquete se ha instalado según las instrucciones en las secciones previas.
-
-Para PySimpleSoap, realizar los siguientes pasos:
-
-```
-hg clone https://code.google.com/p/pysimplesoap/ 
-cd pysimplesoap
-hg update reingart
-c:\python25\python.exe setup.py install
-```
-
-Ver nota sobre rama _reingart_ en sección anterior.
-
-Ídem para PyFPDF:
-
-```
-hg clone https://code.google.com/p/pyfpdf/ 
-cd pyfpdf
-c:\python25\python.exe setup.py install
-```
 
 #### Adicionales ####
 
@@ -226,6 +185,50 @@ De lo contrario, la interfaz no tendrá en cuenta las URLs de los servidores de 
 **Nota**: Esto no aplica a los módulos para Python (`wsfev1.py`, `wsfexv1.py`, etc.), pero también por defecto funcionan con URL de homologación.
 
 Lo mismo aplica para WSFEv1 y WSMTXCA.
+
+
+### Instalación automatizada ###
+
+**Importante:** esta sección es para usuarios avanzados, recomendamos ver el [video explicativo](https://www.youtube.com/watch?v=QLy2XhL0f5M) y la sección anterior para un método más general.
+
+Para facilitar la instalación se proveen dos scripts que automatizan el proceso:
+
+  * [venv.bat](https://code.google.com/p/pyafipws/source/browse/venv.bat): crea un entorno virtual (opcional, ver [abajo](InstalacionCodigoFuente#Entornos_Virtuales_(virtualenv).md))
+  * [setup.bat](https://code.google.com/p/pyafipws/source/browse/setup.bat): descarga e instala las dependencias, registrando todos los componentes
+
+Pasos **instalación rápida**:
+  1. Descargar [pyafipws-master.zip](https://github.com/reingart/pyafipws/archive/master.zip),  descomprimirlo e ingresar a la carpeta pyafipws-master
+  1. Ejecutar `setup.bat` (doble click o por una consola `cmd`)
+
+Se recomienda ejecutarlos como Administrador, y es necesario instalar [Python 2.7.9](https://www.python.org/downloads/windows/) previamente.
+Los usuarios avanzados pueden ejecutar previamente `venv.bat` por consola, para crear un entorno virtual.
+
+Para mayor información ver siguientes secciones con los detalles.
+
+#### Desarrollo ####
+
+Para obtener el código fuente de las dependencias principales (en especial para los contribuidores que deseen realizar ajustes), recomendamos clonar una versión actualizada desde el repositorio.
+
+**Nota:** este paso no es necesario si el paquete se ha instalado según las instrucciones en las secciones previas.
+
+Para PySimpleSoap, realizar los siguientes pasos:
+
+```
+hg clone https://code.google.com/p/pysimplesoap/ 
+cd pysimplesoap
+hg update reingart
+c:\python25\python.exe setup.py install
+```
+
+Ver nota sobre rama _reingart_ en sección anterior.
+
+Ídem para PyFPDF:
+
+```
+hg clone https://code.google.com/p/pyfpdf/ 
+cd pyfpdf
+c:\python25\python.exe setup.py install
+```
 
 # Entornos Virtuales (virtualenv) #
 
