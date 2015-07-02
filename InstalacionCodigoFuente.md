@@ -169,23 +169,6 @@ Para armar el paquete comprimido autoextraible se requiere la herramienta [7-zip
   * [7za465.zip](http://downloads.sourceforge.net/sevenzip/7za465.zip) (compresor 7z.exe por linea de comando)
   * [7za914.zip](http://downloads.sourceforge.net/project/sevenzip/7-Zip/9.14/7za914.zip) (extras para autoextractor 7zSD.sfx)
 
-# Uso en Producción #
-
-Por diseño, la interfaz COM (`pyafipws.py`, `wsaa.py`) y herramientas (`rece.py`, `recex.py` y `receb.py`) funcionan en modo homologación, para habilitar modo producción, por ej. editar la linea [#28](http://code.google.com/p/pyafipws/source/browse/pyafipws.py#28):
-```
-HOMO = True
-```
-y cambiarla a:
-```
-HOMO = False
-```
-
-De lo contrario, la interfaz no tendrá en cuenta las URLs de los servidores de Producción, aunque sean informadas en CallWSAA y Conectar.
-
-**Nota**: Esto no aplica a los módulos para Python (`wsfev1.py`, `wsfexv1.py`, etc.), pero también por defecto funcionan con URL de homologación.
-
-Lo mismo aplica para WSFEv1 y WSMTXCA.
-
 
 ### Instalación automatizada ###
 
@@ -229,6 +212,24 @@ hg clone https://code.google.com/p/pyfpdf/
 cd pyfpdf
 c:\python25\python.exe setup.py install
 ```
+
+# Uso en Producción #
+
+Por diseño, la interfaz COM (`pyafipws.py`, `wsaa.py`) y herramientas (`rece.py`, `recex.py` y `receb.py`) funcionan en modo homologación, para habilitar modo producción, por ej. editar la linea [#28](http://code.google.com/p/pyafipws/source/browse/pyafipws.py#28):
+```
+HOMO = True
+```
+y cambiarla a:
+```
+HOMO = False
+```
+
+De lo contrario, la interfaz no tendrá en cuenta las URLs de los servidores de Producción, aunque sean informadas en CallWSAA y Conectar.
+
+**Nota**: Esto no aplica a los módulos para Python (`wsfev1.py`, `wsfexv1.py`, etc.), pero también por defecto funcionan con URL de homologación.
+
+Lo mismo aplica para WSFEv1 y WSMTXCA.
+
 
 # Entornos Virtuales (virtualenv) #
 
