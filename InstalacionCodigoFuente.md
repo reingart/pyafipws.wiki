@@ -106,7 +106,7 @@ Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar 
 | [Python](http://www.python.org) (lenguaje programación) | [Python 2.5.4](http://www.python.org/ftp/python/2.5.4/python-2.5.4.msi) | [Python 2.7.10](https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi) | [Python 2.7.10 "amd64"](https://www.python.org/ftp/python/2.7.10/python-2.7.10.amd64.msi) | soporte para Python 3.x próximamente |
 | [OpenSSL](https://www.openssl.org/) (seguridad SSL/TLS) | [Win32OpenSSL 0.9.7m](http://www.sistemasagiles.com.ar/soft/Win32OpenSSL-0_9_8i.exe) `**` | [Win32OpenSSL 1.0.2c](http://slproweb.com/download/Win32OpenSSL-1_0_2c.exe) | [Win64OpenSSL 1.0.1o](http://slproweb.com/download/Win64OpenSSL-1_0_1o.exe) | opcional, solo necesario para generar certificados / compilar M2Crypto|
 | [M2Crypto](http://chandlerproject.org/Projects/MeTooCrypto) (OpenSSL para Python) | [inst. v0.18.2](http://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.18.2.win32-py2.5.exe) `**` |  [inst. v0.22.3](http://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.22.3.win32-py2.7.exe) `*` | [inst. v0.21.1 "amd64"](http://chandlerproject.org/pub/Projects/MeTooCrypto/M2Crypto-0.21.1.win-amd64-py2.7.exe) | o superior, salvo 0.19 no funcionaba correctamente |
-| [httplib2](https://github.com/jcgregorio/httplib2) (biblioteca conexión HTTP) | [fuentes v0.4.0](http://httplib2.googlecode.com/files/httplib2-0.4.0.zip) | [inst. v0.9](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win32.exe) `*` | [inst. v0.9 "amd64"](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win-amd64.exe) `*`| Para instalar las fuentes, descomprimir y ejecutar por línea de comando: `c:\python25\python.exe setup.py install` |
+| [httplib2](https://github.com/jcgregorio/httplib2) (biblioteca conexión HTTP) | [fuentes v0.4.0](http://httplib2.googlecode.com/files/httplib2-0.4.0.zip) | [inst. v0.9](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win32.exe) `*` | [inst. v0.9 "amd64"](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win-amd64.exe) `*`| Para instalar las fuentes, descomprimir y ejecutar por línea de comando: `c:\python27\python.exe setup.py install` |
 | [Extensiones Windows](http://starship.python.net/crew/mhammond/win32/) para interfase COM | [pywin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20219/pywin32-219.win32-py2.5.exe/download) | [inst. v219](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-219.win32-py2.7.exe) | [inst. v219 "amd64"](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-219.win-amd64-py2.7.exe) | opcional, solo para comunicación con VB, VFP, .NET, Java y similares |
 | [PySimpleSOAP](https://code.google.com/p/pysimplesoap/) (webservices) | [fuentes](https://pysimplesoap.googlecode.com/archive/reingart.zip) (zip) | [inst. v1.08d](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win32.exe) (PyPI) | [inst. v1.08d "amd64"](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win-amd64.exe) (PyPI)  | Ver abajo para versiones actualizadas |
 | [PyFPDF](https://code.google.com/p/pyfpdf/) (generación PDF) | [fuentes](https://pyfpdf.googlecode.com/archive/default.zip) (zip) | [inst. v1.7.2](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win32.exe) (PyPI) | [inst. v1.7.2 "amd64"](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win-amd64.exe) (PyPI) | Ver abajo para versiones actualizadas |
@@ -121,7 +121,7 @@ Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar 
 
 #### Adicionales ####
 
-Para soporte proxy avanzado instalar [ScksiPy](http://sourceforge.net/projects/socksipy) y copiar `socks.py` en `C:\Python25\Lib\site-packages` Opcional (no sería necesario para python 2.7).
+Para soporte proxy avanzado instalar [ScksiPy](http://sourceforge.net/projects/socksipy) y copiar `socks.py` en `C:\Python27\Lib\site-packages` Opcional (no sería necesario para python 2.7).
 Recomendamos [PyCurl](http://pycurl.sourceforge.net/) para cuestiones avanzadas y esquemas de autenticación propietaria (compatibilidad con MS ISA Server)
 
 
@@ -135,16 +135,16 @@ Para usar la tablas de intercambio dbf (dBase, Clipper, Fox Pro, etc.) se debe i
 
 Para registrar el Servidor COM y poder acceder desde otros lenguajes ejecutar:
 ```
-c:\python25\python.exe pyafipws.py --register
-c:\python25\python.exe wsaa.py --register
-c:\python25\python.exe wsfev1.py --register
-c:\python25\python.exe wsmtx.py --register
-c:\python25\python.exe wsfexv1.py --register
-c:\python25\python.exe wscoc.py --register
-c:\python25\python.exe wsctg11.py --register
-c:\python25\python.exe wslpg.py --register
-c:\python25\python.exe cot.py --register
-c:\python25\python.exe trazamed.py --register
+c:\python27\python.exe pyafipws.py --register
+c:\python27\python.exe wsaa.py --register
+c:\python27\python.exe wsfev1.py --register
+c:\python27\python.exe wsmtx.py --register
+c:\python27\python.exe wsfexv1.py --register
+c:\python27\python.exe wscoc.py --register
+c:\python27\python.exe wsctg11.py --register
+c:\python27\python.exe wslpg.py --register
+c:\python27\python.exe cot.py --register
+c:\python27\python.exe trazamed.py --register
 ```
 
 **NOTA**: `pyafipws.py` es obsoleto y se mantiene por compatibilidad, utilizar los nuevos componentes modulares (`wsaa.py`, `wsfev1.py`, etc.)
@@ -158,7 +158,7 @@ http://nsis.sourceforge.net/Main_Page
 
 Para generar los nuevos instaladores revisar el script de instalación [setup.py](https://code.google.com/p/pyafipws/source/browse/setup.py) y ejecutar:
 ```
-c:\python25\python.exe setup.py py2exe
+c:\python27\python.exe setup.py py2exe
 ```
 
 Ver documentación del nuevo instalador en [Manual](http://www.sistemasagiles.com.ar/trac/wiki/ManualPyAfipWs#Instalación) (pasos, opciones e instalación desatendida).
@@ -200,7 +200,7 @@ Para PySimpleSoap, realizar los siguientes pasos:
 hg clone https://code.google.com/p/pysimplesoap/ 
 cd pysimplesoap
 hg update reingart
-c:\python25\python.exe setup.py install
+c:\python27\python.exe setup.py install
 ```
 
 Ver nota sobre rama _reingart_ en sección anterior.
@@ -210,7 +210,7 @@ Ver nota sobre rama _reingart_ en sección anterior.
 ```
 hg clone https://code.google.com/p/pyfpdf/ 
 cd pyfpdf
-c:\python25\python.exe setup.py install
+c:\python27\python.exe setup.py install
 ```
 
 # Uso en Producción #
