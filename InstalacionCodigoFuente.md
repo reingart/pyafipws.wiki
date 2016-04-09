@@ -30,26 +30,21 @@ Para PyI25 (códigos de barra) es requerida la biblioteca [Python Imaging Librar
 
 Instalar dependencias:
 ```
-apt-get install python-httplib2 python-m2crypto
+sudo apt-get install python-httplib2 python-m2crypto python-pip
 ```
 
 Descargar e instalar PySimpleSoap:
 
 ```
-hg clone https://code.google.com/p/pysimplesoap/ -b reingart
-cd pysimplesoap
-hg update reingart
-sudo python setup.py install
+sudo pip install pysimplesoap==1.08.9 --upgrade
 ```
 
-**Nota:** se recomienda actualizar a la rama _reingart_ ya que la versión de desarrollo tiene algunos temas menores de incompatibilidad por nuevas características que se han agregado y están en revisión. Ejecutar `hg update reingart` como se indica antes de llamar a `setup.py`
+**Nota:** se recomienda actualizar a la version estable 1.08 actualizada, ya que la versión de desarrollo tiene algunos temas menores de incompatibilidad por nuevas características que se han agregado y están en revisión. 
 
 Descargar e instalar PyFPDF:
 
 ```
-hg clone https://code.google.com/p/pyfpdf/ 
-cd pyfpdf
-sudo python setup.py install
+sudo pip install pyfpdf --upgrade
 ```
 
 Para usar el diseñador visual de plantillas PDF o PyRece, necesitará instalar adicionalmente [wxPython](http://www.wxpython.org/)
