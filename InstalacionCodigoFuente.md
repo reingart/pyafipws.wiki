@@ -113,7 +113,7 @@ Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar 
 
   * Algunos paquetes (marcados con asterisco `*`) se han compilado y subido a nuestro servidor para facilitar la instalación a los nuevos usuarios. Por favor dirigirse al sitio de cada proyecto para obtener los paquetes oficiales o mayor información.
   * Ciertos paquetes son versiones históricas (marcados con dos asteriscos `**`), alojados para compatibilidad hacia atrás.
-  * Se recomienda **Python 2.7.9** para nuevas instalaciones, ya que incorpora las últimas características y cubre los recientes temas de seguridad.
+  * Se recomienda **Python 2.7.9** o superior para nuevas instalaciones, ya que incorpora las últimas características y cubre los recientes temas de seguridad.
   * Las versiones "amd64" también funcionan para arquitecturas Intel x86 64 bits (se utiliza la denominación original).
 
 #### Adicionales ####
