@@ -76,7 +76,7 @@ python2.6 setup.py install
 Instalar librería [pysimplesoap](https://code.google.com/p/pysimplesoap) para  para webservices:
 
 ```
-wget https://github.com/pysimplesoap/pysimplesoap/archive/1.07b.zip -O pysimplesoap-reingart.zip
+wget https://pysimplesoap.googlecode.com/archive/reingart.zip -O pysimplesoap-reingart.zip
 unzip pysimplesoap-reingart.zip
 cd pysimplesoap-*
 python2.6 setup.py install
