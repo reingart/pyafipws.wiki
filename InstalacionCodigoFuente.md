@@ -41,6 +41,8 @@ sudo pip install pysimplesoap==1.08.9 --upgrade
 
 **Nota:** se recomienda actualizar a la version estable 1.08 actualizada, ya que la versión de desarrollo tiene algunos temas menores de incompatibilidad por nuevas características que se han agregado y están en revisión. 
 
+En caso de recibir `ssl.SSLEOFError: EOF occurred in violation of protocol (_ssl.c:590)`, utilizar versión `pysimplesoap==1.08.8` para compatibilidad con protocolo de seguridad antiguo en homologación.
+
 Descargar e instalar PyFPDF:
 
 ```
@@ -62,19 +64,19 @@ rpm -ivh epel-release-5-4.noarch.rpm
 yum install python26
 ```
 
-Instalar dependencia [httplib2](https://code.google.com/p/httplib2/):
+Instalar dependencia [httplib2](https://github.com/httplib2/httplib2):
 
 ```
-wget https://httplib2.googlecode.com/files/httplib2-0.8.zip
-unzip httplib2-0.8.zip
-cd httplib2-0.8
+wget https://github.com/httplib2/httplib2/archive/master.zip -O httplib2
+unzip httplib2.zip
+cd httplib2-*
 python2.6 setup.py install
 ```
 
 Instalar librería [pysimplesoap](https://code.google.com/p/pysimplesoap) para  para webservices:
 
 ```
-wget https://pysimplesoap.googlecode.com/archive/reingart.zip -O pysimplesoap-reingart.zip
+wget https://github.com/pysimplesoap/pysimplesoap/archive/1.07b.zip -O pysimplesoap-reingart.zip
 unzip pysimplesoap-reingart.zip
 cd pysimplesoap-*
 python2.6 setup.py install
@@ -83,7 +85,7 @@ python2.6 setup.py install
 Instalar librería [pyfpdf](https://code.google.com/p/pyfpdf) para PDF:
 
 ```
-wget https://pyfpdf.googlecode.com/archive/default.zip -O pyfpdf.zip
+wget https://github.com/httplib2/httplib2/archive/master.zip -O pyfpdf.zip
 unzip pyfpdf.zip
 cd pyfpdf-*
 python2.6 setup.py install
@@ -192,7 +194,7 @@ Para obtener el código fuente de las dependencias principales (en especial para
 Para PySimpleSoap, realizar los siguientes pasos:
 
 ```
-hg clone https://code.google.com/p/pysimplesoap/ 
+hg clone git+https://github.com/pysimplesoap/pysimplesoap.git
 cd pysimplesoap
 hg update reingart
 c:\python27\python.exe setup.py install
@@ -203,7 +205,7 @@ Ver nota sobre rama _reingart_ en sección anterior.
 Ídem para PyFPDF:
 
 ```
-hg clone https://code.google.com/p/pyfpdf/ 
+hg clone git+https://github.com/reingart/pyfpdf/ 
 cd pyfpdf
 c:\python27\python.exe setup.py install
 ```
@@ -236,7 +238,7 @@ Ejemplo para Debian/Ubuntu (abrir una terminal y ejecutar los comandos):
 
 ```
 sudo apt-get install python-dev swig python-virtualenv mercurial python-pip libssl-dev
-hg clone https://code.google.com/p/pyafipws
+hg clone git+https://github.com/reingart/pyafipws.git
 cd pyafipws
 virtualenv venv
 source venv/bin/activate
