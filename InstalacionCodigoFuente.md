@@ -13,9 +13,9 @@ Para usar la interfaz y herramientas relacionadas no es necesario compilar ni em
 Descargar el código fuente:
   * Desde [pyafipws-master.zip](https://github.com/reingart/pyafipws/archive/master.zip) (última versión para desarrollo empaquetada de [GitHub](https://github.com/reingart/pyafipws)) **recomendado**
   * Desde [releases](https://github.com/reingart/pyafipws/releases) (versiones estables y preliminares),  y descomprimir en una carpeta, por ej. pyafipws
-  * Desde el [Repositorio Principal](https://github.com/reingart/pyafipws/) versión de desarrollo, requiere Git, [Mercurial](http://mercurial.selenic.com/) y [HgGit](http://hg-git.github.io/):
+  * Desde el [Repositorio Principal](https://github.com/reingart/pyafipws/) versión de desarrollo, requiere Git o [Mercurial](http://mercurial.selenic.com/) y [HgGit](http://hg-git.github.io/):
 ```
-git clone git+ssh://git@github.com/reingart/pyafipws.git pyafipws
+hg clone git+https://github.com/reingart/pyafipws.git pyafipws  --config extensions.hggit=
 ```
 
 Para WSFEv1 y WSMTXCA es necesaria adicionalmente la librería [PySimpleSoap](https://github.com/pysimplesoap/pysimplesoap), especificamente la rama [pysimplesoap-reingart.zip](https://pysimplesoap.googlecode.com/archive/reingart.zip) (archivo comprimido)
@@ -101,9 +101,9 @@ Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar 
 | **Software a Instalar** | **Python 2.5** (WinXP) | **Python 2.7** (Win7 o sup)  _32 bits_ | **Python 2.7** (Win7 o sup)  _64 bits_  | **Notas** |
 |:------------------------|:-----------------------|:---------------------------------------|:----------------------------------------|:----------|
 | [Python](http://www.python.org) (lenguaje programación) | [Python 2.5.4](http://www.python.org/ftp/python/2.5.4/python-2.5.4.msi) | [Python 2.7.12](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) | [Python 2.7.10 "amd64"](https://www.python.org/ftp/python/2.7.10/python-2.7.10.amd64.msi) | soporte para Python 3.x próximamente |
-| [OpenSSL](https://www.openssl.org/) (seguridad SSL/TLS) | [Win32OpenSSL 0.9.7m](http://www.sistemasagiles.com.ar/soft/Win32OpenSSL-0_9_8i.exe) `**` | [Win32OpenSSL 1.0.2h](https://slproweb.com/download/Win32OpenSSL-1_0_2h.exe) | [Win64OpenSSL 1.0.2h](https://slproweb.com/download/Win64OpenSSL-1_0_2h.exe) | opcional, solo necesario para generar certificados / compilar M2Crypto|
-| [M2Crypto](http://chandlerproject.org/Projects/MeTooCrypto) (OpenSSL para Python) | [inst. v0.18.2](http://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.18.2.win32-py2.5.exe) `**` |  [inst. v0.22.3](http://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.22.3.win32-py2.7.exe) `*` | [inst. v0.21.1 "amd64"](http://chandlerproject.org/pub/Projects/MeTooCrypto/M2Crypto-0.21.1.win-amd64-py2.7.exe) | o superior, salvo 0.19 no funcionaba correctamente |
-| [httplib2](https://github.com/httplib2/httplib2) (biblioteca conexión HTTP) | [fuentes v0.4.0](http://httplib2.googlecode.com/files/httplib2-0.4.0.zip) | [inst. v0.9](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win32.exe) `*` | [inst. v0.9 "amd64"](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win-amd64.exe) `*`| Para instalar las fuentes, descomprimir y ejecutar por línea de comando: `c:\python27\python.exe setup.py install` |
+| [OpenSSL](https://www.openssl.org/) (seguridad SSL/TLS) | [Win32OpenSSL 0.9.7m](https://www.sistemasagiles.com.ar/soft/Win32OpenSSL-0_9_8i.exe) `**` | [Win32OpenSSL 1.0.2h](https://slproweb.com/download/Win32OpenSSL-1_0_2h.exe) | [Win64OpenSSL 1.0.2h](https://slproweb.com/download/Win64OpenSSL-1_0_2h.exe) | opcional, solo necesario para generar certificados / compilar M2Crypto|
+| [M2Crypto](http://chandlerproject.org/Projects/MeTooCrypto) (OpenSSL para Python) | [inst. v0.18.2](https://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.18.2.win32-py2.5.exe) `**` |  [inst. v0.22.3](https://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.22.3.win32-py2.7.exe) `*` | [inst. v0.21.1 "amd64"](http://chandlerproject.org/pub/Projects/MeTooCrypto/M2Crypto-0.21.1.win-amd64-py2.7.exe) | o superior, salvo 0.19 no funcionaba correctamente |
+| [httplib2](https://github.com/httplib2/httplib2) (biblioteca conexión HTTP) | [fuentes v0.4.0](http://httplib2.googlecode.com/files/httplib2-0.4.0.zip) | [inst. v0.9](https://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win32.exe) `*` | [inst. v0.9 "amd64"](https://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win-amd64.exe) `*`| Para instalar las fuentes, descomprimir y ejecutar por línea de comando: `c:\python27\python.exe setup.py install` |
 | [Extensiones Windows](http://starship.python.net/crew/mhammond/win32/) para interfase COM | [pywin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20219/pywin32-219.win32-py2.5.exe/download) | [inst. v219](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-219.win32-py2.7.exe) | [inst. v219 "amd64"](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-219.win-amd64-py2.7.exe) | opcional, solo para comunicación con VB, VFP, .NET, Java y similares |
 | [PySimpleSOAP](https://github.com/pysimplesoap/pysimplesoap) (webservices) | [fuentes](https://pysimplesoap.googlecode.com/archive/reingart.zip) (zip) | [inst. v1.08d](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win32.exe) (PyPI) | [inst. v1.08d "amd64"](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win-amd64.exe) (PyPI)  | Ver abajo para versiones actualizadas |
 | [PyFPDF](https://github.com/reingart/pyfpdf) (generación PDF) | [fuentes](https://pyfpdf.googlecode.com/archive/default.zip) (zip) | [inst. v1.7.2](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win32.exe) (PyPI) | [inst. v1.7.2 "amd64"](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win-amd64.exe) (PyPI) | Ver abajo para versiones actualizadas |
@@ -124,7 +124,7 @@ Recomendamos [PyCurl](http://pycurl.sourceforge.net/) para cuestiones avanzadas 
 
 Para usar el diseñador visual de plantillas PDF o PyRece, necesitará instalar adicionalmente [wxPython](http://www.wxpython.org/) ([versión 2.8.10.1 para Python 2.5](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.10.1/wxPython2.8-win32-unicode-2.8.10.1-py25.exe/download))
 
-Para usar la tablas de intercambio dbf (dBase, Clipper, Fox Pro, etc.) se debe instalar [dbf 0.88.019](http://www.sistemasagiles.com.ar/soft/pyafipws/dbf-0.88.019-python.zip) o superior (descomprimirla en la carpeta de pyafipws, y los .py deben quedar adentro de la subcarpeta dbf). Ver el paquete actualizado en [PyPI](https://pypi.python.org/pypi/dbf) para versiones posteriores
+Para usar la tablas de intercambio dbf (dBase, Clipper, Fox Pro, etc.) se debe instalar [dbf 0.88.019](https://www.sistemasagiles.com.ar/soft/pyafipws/dbf-0.88.019-python.zip) o superior (descomprimirla en la carpeta de pyafipws, y los .py deben quedar adentro de la subcarpeta dbf). Ver el paquete actualizado en [PyPI](https://pypi.python.org/pypi/dbf) para versiones posteriores
 
 **NOTA**: Se recomienda revisar los sitios en búsqueda de actualizaciones que pudieran corresponder, y verificar que la versión de la biblioteca descargada es compatible con la versión de Python elegida.
 
@@ -194,7 +194,7 @@ Para obtener el código fuente de las dependencias principales (en especial para
 Para PySimpleSoap, realizar los siguientes pasos:
 
 ```
-hg clone git+https://github.com/pysimplesoap/pysimplesoap.git
+hg clone git+https://github.com/pysimplesoap/pysimplesoap.git  --config extensions.hggit=
 cd pysimplesoap
 hg update reingart
 c:\python27\python.exe setup.py install
@@ -237,8 +237,8 @@ Los siguientes comandos clonan el repositorio, crean un virtualenv e instalan lo
 Ejemplo para Debian/Ubuntu (abrir una terminal y ejecutar los comandos):
 
 ```
-sudo apt-get install python-dev swig python-virtualenv mercurial python-pip libssl-dev
-hg clone git+https://github.com/reingart/pyafipws.git
+sudo apt-get install python-dev swig python-virtualenv mercurial python-pip libssl-dev python-dulwich
+hg clone git+https://github.com/reingart/pyafipws.git   --config extensions.hggit=
 cd pyafipws
 virtualenv venv
 source venv/bin/activate
@@ -275,8 +275,8 @@ venv\Scripts\activate
 
 Instalar las dependencias binarias (precompiladas):
 ```
-pip install http://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.22.3-cp27-none-win32.whl
-pip install http://www.sistemasagiles.com.ar/soft/pyafipws/pywin32-219-cp27-none-win32.whl
+pip install https://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.22.3-cp27-none-win32.whl
+pip install https://www.sistemasagiles.com.ar/soft/pyafipws/pywin32-219-cp27-none-win32.whl
 ```
 
 Instalar el resto de los requerimientos:
