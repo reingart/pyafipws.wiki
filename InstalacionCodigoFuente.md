@@ -3,12 +3,12 @@ Antes de proceder, recomendamos revisar y consultar los siguientes sitios:
   * [Grupo de Usuarios](https://groups.google.com/group/pyafipws?hl=es): novedades, consultas y comentarios generales (foro público abierto, comunitario y gratuito)
   * [Python Argentina](http://www.python.org.ar/pyar/ListaDeCorreo): soporte técnico sobre python comunitario gratuito (por lista de correo, chat, etc.)
   * [Sitio Web del Proyecto](http://www.pyafipws.com.ar/): información técnica y anuncios
-  * [Incidencias](http://code.google.com/p/pyafipws/issues/list?can=1&q=&colspec=ID+Type+Status+Priority+Milestone+Owner+Summary&cells=tiles): tickets con consultas o inconvenientes para su resolución.
+  * [Incidencias](https://github.com/reingart/pyafipws/issues): tickets con cuestiones técnicas internas del proyecto para su resolución.
   * **VIDEO Explicativo Paso a Paso:** [Windows 10](https://www.youtube.com/watch?v=QLy2XhL0f5M) **¡nuevo!** (funciona también para Windows 8.1, 7 y otros), o [WinXP](http://www.youtube.com/watch?v=y12qv93c4s8) sobre instalación en Windows: Python, dependencias y prueba en producción.
 
 # Instalación desde el código fuente #
 
-Para usar la interfaz y herramientas relacionadas no es necesario compilar ni empaquetar o generar instaladores, simplemente se puede utilizar el código fuente (respetando la licencia [GPLv3](http://code.google.com/p/pyafipws/source/browse/licencia.txt) de software libre), como se describe a continuación:
+Para usar la interfaz y herramientas relacionadas no es necesario compilar ni empaquetar o generar instaladores, simplemente se puede utilizar el código fuente (respetando la licencia [GPLv3](https://github.com/reingart/pyafipws/blob/master/licencia.txt) de software libre), como se describe a continuación:
 
 Descargar el código fuente:
   * Desde [pyafipws-master.zip](https://github.com/reingart/pyafipws/archive/master.zip) (última versión para desarrollo empaquetada de [GitHub](https://github.com/reingart/pyafipws)) **recomendado**
@@ -73,7 +73,7 @@ cd httplib2-*
 python2.6 setup.py install
 ```
 
-Instalar librería [pysimplesoap](https://code.google.com/p/pysimplesoap) para  para webservices:
+Instalar librería [pysimplesoap](https://github.com/pysimplesoap/pysimplesoap) para  para webservices:
 
 ```
 wget https://pysimplesoap.googlecode.com/archive/reingart.zip -O pysimplesoap-reingart.zip
@@ -82,7 +82,7 @@ cd pysimplesoap-*
 python2.6 setup.py install
 ```
 
-Instalar librería [pyfpdf](https://code.google.com/p/pyfpdf) para PDF:
+Instalar librería [pyfpdf](https://github.com/reingart/pyfpdf) para PDF:
 
 ```
 wget https://github.com/httplib2/httplib2/archive/master.zip -O pyfpdf.zip
@@ -105,9 +105,9 @@ Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar 
 | [M2Crypto](http://chandlerproject.org/Projects/MeTooCrypto) (OpenSSL para Python) | [inst. v0.18.2](http://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.18.2.win32-py2.5.exe) `**` |  [inst. v0.22.3](http://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.22.3.win32-py2.7.exe) `*` | [inst. v0.21.1 "amd64"](http://chandlerproject.org/pub/Projects/MeTooCrypto/M2Crypto-0.21.1.win-amd64-py2.7.exe) | o superior, salvo 0.19 no funcionaba correctamente |
 | [httplib2](https://github.com/httplib2/httplib2) (biblioteca conexión HTTP) | [fuentes v0.4.0](http://httplib2.googlecode.com/files/httplib2-0.4.0.zip) | [inst. v0.9](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win32.exe) `*` | [inst. v0.9 "amd64"](http://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win-amd64.exe) `*`| Para instalar las fuentes, descomprimir y ejecutar por línea de comando: `c:\python27\python.exe setup.py install` |
 | [Extensiones Windows](http://starship.python.net/crew/mhammond/win32/) para interfase COM | [pywin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20219/pywin32-219.win32-py2.5.exe/download) | [inst. v219](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-219.win32-py2.7.exe) | [inst. v219 "amd64"](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-219.win-amd64-py2.7.exe) | opcional, solo para comunicación con VB, VFP, .NET, Java y similares |
-| [PySimpleSOAP](https://code.google.com/p/pysimplesoap/) (webservices) | [fuentes](https://pysimplesoap.googlecode.com/archive/reingart.zip) (zip) | [inst. v1.08d](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win32.exe) (PyPI) | [inst. v1.08d "amd64"](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win-amd64.exe) (PyPI)  | Ver abajo para versiones actualizadas |
-| [PyFPDF](https://code.google.com/p/pyfpdf/) (generación PDF) | [fuentes](https://pyfpdf.googlecode.com/archive/default.zip) (zip) | [inst. v1.7.2](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win32.exe) (PyPI) | [inst. v1.7.2 "amd64"](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win-amd64.exe) (PyPI) | Ver abajo para versiones actualizadas |
-| [PIL / Pillow](https://code.google.com/p/pyfpdf/) (imágenes) | [inst. v1.1.7](http://effbot.org/downloads/PIL-1.1.7.win32-py2.5.exe) | [inst. v1.1.7](http://effbot.org/downloads/PIL-1.1.7.win32-py2.7.exe) | [inst. v2.7.0 "amd64"](https://pypi.python.org/packages/2.7/P/Pillow/Pillow-2.7.0.win-amd64-py2.7.exe#md5=df1219055fea2d34370a56efd8d27b29) (PyPI) | solo necesario para generación de imágenes |
+| [PySimpleSOAP](https://github.com/pysimplesoap/pysimplesoap) (webservices) | [fuentes](https://pysimplesoap.googlecode.com/archive/reingart.zip) (zip) | [inst. v1.08d](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win32.exe) (PyPI) | [inst. v1.08d "amd64"](https://pypi.python.org/packages/any/P/PySimpleSOAP/PySimpleSOAP-1.08d.win-amd64.exe) (PyPI)  | Ver abajo para versiones actualizadas |
+| [PyFPDF](https://github.com/reingart/pyfpdf) (generación PDF) | [fuentes](https://pyfpdf.googlecode.com/archive/default.zip) (zip) | [inst. v1.7.2](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win32.exe) (PyPI) | [inst. v1.7.2 "amd64"](https://pypi.python.org/packages/any/f/fpdf/fpdf-1.7.2.win-amd64.exe) (PyPI) | Ver abajo para versiones actualizadas |
+| [PIL](http://www.pythonware.com/products/pil/) / [Pillow](https://github.com/python-pillow/Pillow) (imágenes) | [inst. v1.1.7](http://effbot.org/downloads/PIL-1.1.7.win32-py2.5.exe) | [inst. v1.1.7](http://effbot.org/downloads/PIL-1.1.7.win32-py2.7.exe) | [inst. v2.7.0 "amd64"](https://pypi.python.org/packages/2.7/P/Pillow/Pillow-2.7.0.win-amd64-py2.7.exe#md5=df1219055fea2d34370a56efd8d27b29) (PyPI) | solo necesario para generación de imágenes |
 
 **Notas**:
 
@@ -153,7 +153,7 @@ Instalar [py2exe](http://sourceforge.net/projects/py2exe/files/).
 Para los nuevos instaladores para Windows es necesario tener Nullsoft Scriptable Install System (NSIS):
 http://nsis.sourceforge.net/Main_Page
 
-Para generar los nuevos instaladores revisar el script de instalación [setup.py](https://code.google.com/p/pyafipws/source/browse/setup.py) y ejecutar:
+Para generar los nuevos instaladores revisar el script de instalación [setup.py](https://github.com/reingart/pyafipws/blob/master/setup.py) y ejecutar:
 ```
 c:\python27\python.exe setup.py py2exe
 ```
@@ -173,8 +173,8 @@ Para armar el paquete comprimido autoextraible se requiere la herramienta [7-zip
 
 Para facilitar la instalación se proveen dos scripts que automatizan el proceso:
 
-  * [venv.bat](https://code.google.com/p/pyafipws/source/browse/venv.bat): crea un entorno virtual (opcional, ver [abajo](InstalacionCodigoFuente#Entornos_Virtuales_(virtualenv).md))
-  * [setup.bat](https://code.google.com/p/pyafipws/source/browse/setup.bat): descarga e instala las dependencias, registrando todos los componentes
+  * [venv.bat](https://github.com/reingart/pyafipws/blob/master/venv.bat): crea un entorno virtual (opcional, ver [abajo](InstalacionCodigoFuente#Entornos_Virtuales_(virtualenv).md))
+  * [setup.bat](https://github.com/reingart/pyafipws/blob/master/setup.bat): descarga e instala las dependencias, registrando todos los componentes
 
 Pasos **instalación rápida**:
   1. Descargar [pyafipws-master.zip](https://github.com/reingart/pyafipws/archive/master.zip),  descomprimirlo e ingresar a la carpeta pyafipws-master
@@ -212,7 +212,7 @@ c:\python27\python.exe setup.py install
 
 # Uso en Producción #
 
-Por diseño, la interfaz COM (`pyafipws.py`, `wsaa.py`) y herramientas (`rece.py`, `recex.py` y `receb.py`) funcionan en modo homologación, para habilitar modo producción, por ej. editar la linea [#28](http://code.google.com/p/pyafipws/source/browse/pyafipws.py#28):
+Por diseño, la interfaz COM (`pyafipws.py`, `wsaa.py`) y herramientas (`rece.py`, `recex.py` y `receb.py`) funcionan en modo homologación, para habilitar modo producción, por ej. editar la linea [#35](https://github.com/reingart/pyafipws/blob/master/pyafipws.py#L35):
 ```
 HOMO = True
 ```
@@ -221,11 +221,11 @@ y cambiarla a:
 HOMO = False
 ```
 
-De lo contrario, la interfaz no tendrá en cuenta las URLs de los servidores de Producción, aunque sean informadas en CallWSAA y Conectar.
+De lo contrario, la interfaz no tendrá en cuenta las URLs de los servidores de Producción, aunque sean informadas en `CallWSAA` y `Conectar`.
 
 **Nota**: Esto no aplica a los módulos para Python (`wsfev1.py`, `wsfexv1.py`, etc.), pero también por defecto funcionan con URL de homologación.
 
-Lo mismo aplica para WSFEv1 y WSMTXCA.
+Lo mismo aplica para `WSFEv1` y `WSMTXCA`.
 
 
 # Entornos Virtuales (virtualenv) #
