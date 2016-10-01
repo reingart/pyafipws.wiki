@@ -101,7 +101,7 @@ Para utilizar este proyecto, desde el código fuente, debe descargar y ejecutar 
 | **Software a Instalar** | **Python 2.5** (WinXP) | **Python 2.7** (Win7 o sup)  _32 bits_ | **Python 2.7** (Win7 o sup)  _64 bits_  | **Notas** |
 |:------------------------|:-----------------------|:---------------------------------------|:----------------------------------------|:----------|
 | [Python](http://www.python.org) (lenguaje programación) | [Python 2.5.4](http://www.python.org/ftp/python/2.5.4/python-2.5.4.msi) | [Python 2.7.12](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) | [Python 2.7.12 "amd64"](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) | soporte para Python 3.x próximamente |
-| [OpenSSL](https://www.openssl.org/) (seguridad SSL/TLS) | [Win32OpenSSL 0.9.7m](https://www.sistemasagiles.com.ar/soft/Win32OpenSSL-0_9_8i.exe) `**` | [Win32OpenSSL 1.0.2h](https://slproweb.com/download/Win32OpenSSL-1_0_2h.exe) | [Win64OpenSSL 1.0.2h](https://slproweb.com/download/Win64OpenSSL-1_0_2h.exe) | opcional, solo necesario para generar certificados / compilar M2Crypto|
+| [OpenSSL](https://www.openssl.org/) (seguridad SSL/TLS) | [Win32OpenSSL 0.9.7m](https://www.sistemasagiles.com.ar/soft/Win32OpenSSL-0_9_8i.exe) `**` | [Win32OpenSSL 1.0.2j](https://slproweb.com/download/Win32OpenSSL-1_0_2j.exe) | [Win64OpenSSL 1.0.2j](https://slproweb.com/download/Win64OpenSSL-1_0_2j.exe) | opcional, solo necesario para generar certificados / compilar M2Crypto|
 | [M2Crypto](http://chandlerproject.org/Projects/MeTooCrypto) (OpenSSL para Python) | [inst. v0.18.2](https://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.18.2.win32-py2.5.exe) `**` |  [inst. v0.22.3](https://www.sistemasagiles.com.ar/soft/pyafipws/M2Crypto-0.22.3.win32-py2.7.exe) `*` | [inst. v0.21.1 "amd64"](http://chandlerproject.org/pub/Projects/MeTooCrypto/M2Crypto-0.21.1.win-amd64-py2.7.exe) | o superior, salvo 0.19 no funcionaba correctamente |
 | [httplib2](https://github.com/httplib2/httplib2) (biblioteca conexión HTTP) | [fuentes v0.4.0](http://httplib2.googlecode.com/files/httplib2-0.4.0.zip) | [inst. v0.9](https://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win32.exe) `*` | [inst. v0.9 "amd64"](https://www.sistemasagiles.com.ar/soft/pyafipws/httplib2-0.9.win-amd64.exe) `*`| Para instalar las fuentes, descomprimir y ejecutar por línea de comando: `c:\python27\python.exe setup.py install` |
 | [Extensiones Windows](http://starship.python.net/crew/mhammond/win32/) para interfase COM | [pywin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20219/pywin32-219.win32-py2.5.exe/download) | [inst. v220](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-220.win32-py2.7.exe) | [inst. v220 "amd64"](http://downloads.sourceforge.net/project/pywin32/pywin32/Build%20219/pywin32-220.win-amd64-py2.7.exe) | opcional, solo para comunicación con VB, VFP, .NET, Java y similares |
@@ -132,19 +132,16 @@ Para usar la tablas de intercambio dbf (dBase, Clipper, Fox Pro, etc.) se debe i
 
 Para registrar el Servidor COM y poder acceder desde otros lenguajes ejecutar:
 ```
-c:\python27\python.exe pyafipws.py --register
 c:\python27\python.exe wsaa.py --register
 c:\python27\python.exe wsfev1.py --register
 c:\python27\python.exe wsmtx.py --register
 c:\python27\python.exe wsfexv1.py --register
 c:\python27\python.exe wscoc.py --register
-c:\python27\python.exe wsctg11.py --register
+c:\python27\python.exe wsctg3.py --register
 c:\python27\python.exe wslpg.py --register
 c:\python27\python.exe cot.py --register
 c:\python27\python.exe trazamed.py --register
 ```
-
-**NOTA**: `pyafipws.py` es obsoleto y se mantiene por compatibilidad, utilizar los nuevos componentes modulares (`wsaa.py`, `wsfev1.py`, etc.)
 
 ### Generación de Instalador ###
 
@@ -160,7 +157,7 @@ c:\python27\python.exe setup.py py2exe
 
 Ver documentación del nuevo instalador en [Manual](http://www.sistemasagiles.com.ar/trac/wiki/ManualPyAfipWs#Instalación) (pasos, opciones e instalación desatendida).
 
-Para el instalador antiguo (desaconsejado ya que es obsoleto y no soporta todos los servicios web), ejecutar el archivo https://code.google.com/p/pyafipws/source/browse/build-pyafipws.bat?name=c14809235349&r=db92558ef8c8778632404769f4e91a2c7ab1209d incluido dentro del código fuente. Dicho archivo genera los mismos instaladores todo-en-uno distribuidos por este proyecto.
+Para el instalador antiguo (desaconsejado ya que es obsoleto y no soporta todos los servicios web), ejecutar el archivo[build-pyafipws.bat](https://code.google.com/p/pyafipws/source/browse/build-pyafipws.bat?name=c14809235349&r=db92558ef8c8778632404769f4e91a2c7ab1209d) incluido dentro del código fuente. Dicho archivo genera los mismos instaladores todo-en-uno distribuidos por este proyecto.
 
 Para armar el paquete comprimido autoextraible se requiere la herramienta [7-zip](http://www.7-zip.org/):
   * [7za465.zip](http://downloads.sourceforge.net/sevenzip/7za465.zip) (compresor 7z.exe por linea de comando)
@@ -212,7 +209,7 @@ c:\python27\python.exe setup.py install
 
 # Uso en Producción #
 
-Por diseño, la interfaz COM (`pyafipws.py`, `wsaa.py`) y herramientas (`rece.py`, `recex.py` y `receb.py`) funcionan en modo homologación, para habilitar modo producción, por ej. editar la linea [#35](https://github.com/reingart/pyafipws/blob/master/pyafipws.py#L35):
+Por diseño, la interfaz COM (`wsaa.py`, `wsfev1.py`) y herramientas (`rece1.py`, `recex1.py` y `receb1.py`) funcionan en modo homologación, para habilitar modo producción, por ej. editar la linea [#35](https://github.com/reingart/pyafipws/blob/master/wsaa.py#L57):
 ```
 HOMO = True
 ```
