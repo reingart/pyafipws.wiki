@@ -50,9 +50,10 @@ Descargar e instalar PyFPDF:
 sudo pip install pyfpdf --upgrade
 ```
 
-Para usar el diseñador visual de plantillas PDF o PyRece, necesitará instalar adicionalmente [wxPython](http://www.wxpython.org/)
+Para usar el diseñador visual de plantillas PDF o PyRece, necesitará instalar adicionalmente [wxPython](http://www.wxpython.org/) y [gui2py](https://github.com/reingart/gui2py)
 ```
 sudo apt-get install wxpython
+sudo pip install gui2py
 ```
 
 ### Fedora, CentOS, Red-Hat ###
@@ -123,7 +124,7 @@ Para soporte proxy avanzado instalar [ScksiPy](http://sourceforge.net/projects/s
 Recomendamos [PyCurl](http://pycurl.sourceforge.net/) para cuestiones avanzadas y esquemas de autenticación propietaria (compatibilidad con MS ISA Server)
 
 
-Para usar el diseñador visual de plantillas PDF o PyRece, necesitará instalar adicionalmente [wxPython](http://www.wxpython.org/) ([versión 2.8.10.1 para Python 2.5](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.10.1/wxPython2.8-win32-unicode-2.8.10.1-py25.exe/download))
+Para usar el diseñador visual de plantillas PDF o PyRece, necesitará instalar adicionalmente [wxPython](http://www.wxpython.org/) ([versión 2.8.10.1 para Python 2.5](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.10.1/wxPython2.8-win32-unicode-2.8.10.1-py25.exe/download)) y [gui2py](https://github.com/reingart/gui2py)
 
 Para usar la tablas de intercambio dbf (dBase, Clipper, Fox Pro, etc.) se debe instalar [dbf 0.88.019](https://www.sistemasagiles.com.ar/soft/pyafipws/dbf-0.88.019-python.zip) o superior (descomprimirla en la carpeta de pyafipws, y los .py deben quedar adentro de la subcarpeta dbf). Ver el paquete actualizado en [PyPI](https://pypi.python.org/pypi/dbf) para versiones posteriores
 
