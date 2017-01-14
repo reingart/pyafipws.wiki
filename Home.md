@@ -31,7 +31,10 @@ Además, se ha desarrollado una [interface COM](http://www.sistemasagiles.com.ar
   * [wDigDepFiel AFIP](http://www.sistemasagiles.com.ar/trac/wiki/ManualPyAfipWs#wDigDepFiel:DepositarioFiel): depositario fiel (aduana)
   * [WSCOC AFIP](http://www.sistemasagiles.com.ar/trac/wiki/ConsultaOperacionesCambiarias): consultas de operaciones de cambiarias (compras de divisas) RG3210
   * [WSLPG AFIP](http://www.sistemasagiles.com.ar/trac/wiki/LiquidacionPrimariaGranos): Liquidación Electrónica Primaria de Granos RG3419/12 (**nuevo!**)
-  * [WSCDC AFIP](http://www.sistemasagiles.com.ar/trac/wiki/ConstatacionComprobantes): Constatación de Comprobantes emitidos (CAI, CAE, CAEA) **nuevo!**
+  * [WSLTV AFIP](http://www.sistemasagiles.com.ar/trac/wiki/LiquidacionTabacoVerde): Liquidación Tabaco Verde **nuevo!**
+  * [WSLUM AFIP](http://www.sistemasagiles.com.ar/trac/wiki/LiquidacionUnicaMensualLecheria): Liquidación única mensual de lechería **nuevo!**
+  * [WSLSP AFIP](http://www.sistemasagiles.com.ar/trac/wiki/LiquidacionSectorPecuario): Liquidación Sector Pecuario (ganadería) **nuevo!**
+  * [WSCDC AFIP](http://www.sistemasagiles.com.ar/trac/wiki/ConstatacionComprobantes): Constatación de Comprobantes emitidos (CAI, CAE, CAEA) 
   * [COT ARBA](http://www.sistemasagiles.com.ar/trac/wiki/RemitoElectronicoCotArba): remito electrónico (código de operaciones de translado)
   * [TrazaMed ANMAT](http://www.sistemasagiles.com.ar/trac/wiki/TrazabilidadMedicamentos): Programa Nacional de Trazabilidad de Medicamentos Disp.3683/11
   * [Traza  RENPRE](http://www.sistemasagiles.com.ar/trac/wiki/TrazabilidadPrecursoresQuimicos): Programa Nacional de Trazabilidad de Precursores Quimicos Res.900/13 **nuevo!**
