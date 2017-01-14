@@ -1,6 +1,6 @@
 Antes de proceder, recomendamos revisar y consultar los siguientes sitios:
   * [Repositorio (releases)](https://github.com/reingart/pyafipws/releases): actualizaciones generales, versiones de evaluación (instaladores y paquetes de código fuente)
-  * [Sistemas Ágiles](http://www.sistemasagiles.com.ar/trac/wiki/PyAfipWs): soporte comercial pago (asesoramiento inicial gratuito por [email](mailto:facturaelectronica@sistemasagiles.com.ar)). Documentación [Manual de Uso](http://www.sistemasagiles.com.ar/trac/wiki/ManualPyAfipWs), [Actualizaciones](http://www.sistemasagiles.com.ar/trac/wiki/ActualizacionesFacturaElectronica)
+  * [Sistemas Ágiles](http://www.sistemasagiles.com.ar/trac/wiki/PyAfipWs): soporte comercial pago (asesoramiento inicial gratuito por [email](mailto:facturaelectronica@sistemasagiles.com.ar)). Documentación [Manual de Uso](http://www.sistemasagiles.com.ar/trac/wiki/ManualPyAfipWs), **[Actualizaciones](http://www.sistemasagiles.com.ar/trac/wiki/ActualizacionesFacturaElectronica)**
   * [Grupo de Usuarios](https://groups.google.com/group/pyafipws?hl=es): novedades, consultas y comentarios generales (foro público abierto, comunitario y gratuito)
   * [Python Argentina](http://www.python.org.ar/pyar/ListaDeCorreo): soporte técnico sobre python comunitario gratuito (por lista de correo, chat, etc.)
   * [Sitio Web del Proyecto](http://www.pyafipws.com.ar/): información técnica y anuncios
