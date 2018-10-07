@@ -1,6 +1,6 @@
 <table width='100%' border='0'>
 <tr><td width='33%'><a href='http://www.python.org/'><img src='http://www.python.org/static/community_logos/python-logo.png' alt='Python' border='0' align='left' /></a>
-</td><td width='33%'><a href='http://www.pyafipws.com.ar/'><img src='http://www.pyafipws.com.ar/_/rsrc/1262297678232/config/app/images/customLogo/customLogo.gif?revision=1' align='center' border='0' alt='PyAfipWs' /></a>
+</td><td width='33%'><a href='http://www.pyafipws.com.ar/'><img src='https://lh4.googleusercontent.com/dYXPcpiI8A6QymB4JDkxHiEUQGKR9NpgFITIkVqSm6qdEv85fsLaFpIF7iS-ESU1uAEi_j6X6Q=w16383' align='center' border='0' alt='PyAfipWs' /></a>
 </td><td width='33%'><a href='http://www.gnu.org/licenses/gpl.html'><img src='http://www.gnu.org/graphics/gplv3-127x51.png' alt='GPLv3' border='0' align='left' /></a>
 </td>
 </tr>
