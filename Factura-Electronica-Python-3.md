@@ -7,7 +7,7 @@ Ejemplo completo: [factura_electronica.py](https://github.com/reingart/pyafipws/
  * Generación de PDF (con código de barra y demás consideraciones)
 
 Para probarlo descargar la rama py3k:
-```
+```sh
 git clone https://github.com/pyar/pyafipws.git -b py3k
 cd pyafipws
 mkvirtualenv py3k
@@ -34,7 +34,7 @@ Para más información ver InstalacionCodigoFuente
 
 Para correr el ejemplo:
 
-```
+```sh
 cd ejemplos
 python factura_electronica.py
 ```
