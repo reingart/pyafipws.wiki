@@ -52,10 +52,10 @@ Este ejemplo es simple, lo único que hay que pasarle es una lista de dicts:
 ```python
 from factura_electronica import facturar
 
-facturas = {"dni": 12345678, "nombre": "Juan Perez", "domicilio": "Balcarce 50",
+facturas = [{"dni": 12345678, "nombre": "Juan Perez", "domicilio": "Balcarce 50",
  "descripcion": "Cuota Enero", "precio": 300.00,
  "periodo_desde": "20190101", "periodo_hasta": "20190131",
-}
+}]
 facturar(facturas)
 ```
 Si son productos, no hace falta indicar el período.
