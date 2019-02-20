@@ -30,7 +30,7 @@ No tiene muchos requerimientos externos (ver en los requirements, python3 compat
  * httplib2
  * las bibliotecas custom para generar PDF y comunicación SOAP 
 
-Para más información ver InstalacionCodigoFuente
+Para más información ver [Instalación](InstalacionCodigoFuente)
 
 Para correr el ejemplo:
 
