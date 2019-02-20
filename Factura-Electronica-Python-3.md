@@ -60,4 +60,4 @@ facturar(facturas)
 ```
 Si son productos, no hace falta indicar el período.
 
-Para un ejemplo genérico ver [Factura Electronica Python](FacturaElectronicaPython)
+Para un ejemplo genérico de los métodos de WSFEv1 ver [Factura Electronica Python](FacturaElectronicaPython)
