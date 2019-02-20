@@ -59,3 +59,5 @@ facturas = {"dni": 12345678, "nombre": "Juan Perez", "domicilio": "Balcarce 50",
 facturar(facturas)
 ```
 Si son productos, no hace falta indicar el período.
+
+Para un ejemplo genérico ver [Factura Electronica Python](FacturaElectronicaPython)
